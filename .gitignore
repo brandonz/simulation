@@ -1,0 +1,9 @@
+node_modules/
+# renders are reproducible: npm run render:all
+out/
+scratch/
+*.wav
+*.log
+.DS_Store
+# frames/audio extracted from third-party reference videos (analysis lives in research/*.md)
+research/case-study/

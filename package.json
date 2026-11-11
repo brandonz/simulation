@@ -1,0 +1,27 @@
+{
+  "name": "simulation",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "sorting": "tsx videos/sorting-race/index.ts --seed 181",
+    "maze": "tsx videos/maze-race/index.ts --seed 230",
+    "territory": "tsx videos/territory-war/index.ts --seed 47",
+    "duel": "tsx videos/territory-duel/index.ts --seed 140",
+    "glass": "tsx videos/glass-core/index.ts --seed 45",
+    "polyrhythm": "tsx videos/polyrhythm/index.ts --seed 1",
+    "double-or-add": "tsx videos/double-or-add/index.ts --seed 1",
+    "gallery": "tsx scripts/gallery.ts",
+    "render:all": "bash scripts/render-final.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "description": "algoreel: deterministic code-to-video engine + algorithm/physics simulation episodes for short-form social media"
+}

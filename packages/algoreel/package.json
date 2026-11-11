@@ -1,0 +1,17 @@
+{
+  "name": "algoreel",
+  "version": "0.1.0",
+  "description": "Deterministic simulation-to-video engine for short-form algorithm battle videos",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@expo-google-fonts/inter": "^0.4.2",
+    "@expo-google-fonts/jetbrains-mono": "^0.4.1",
+    "@expo-google-fonts/space-grotesk": "^0.4.1",
+    "@napi-rs/canvas": "^1.1.0"
+  }
+}
